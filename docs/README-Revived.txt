@@ -1,5 +1,6 @@
 SUPER TAXI DRIVER - REVIVED
 https://github.com/XSauroxPlayer/SuperTaxiDriver-Revived
+Support / Supporto: https://ko-fi.com/xsauroxplayer
 
 Super Taxi Driver (1999) for Windows 10 and 11, in Italian, English, Spanish, French, German or Dutch.
 No installation and no CD needed: run SuperTaxiDriver.exe and pick the language.

@@ -2,6 +2,8 @@
 
 *[Leggi in italiano](README.it.md)*
 
+[![Support me on Ko-fi](https://ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/xsauroxplayer)
+
 ![Driving at 3440x1440, 21:9](docs/screenshot.png)
 
 **Super Taxi Driver** (1999), running on Windows 10 and 11, in Italian, English, Spanish, French, German or Dutch.
@@ -126,3 +128,7 @@ Test windows stay on top. Environment variables read by `ddraw.dll`:
 
 The code in this repository is under the [MIT License](LICENSE); `wrapper\src\third_party\stb_vorbis.c` is
 public domain (or MIT) by Sean Barrett. Super Taxi Driver and its data belong to their rights holders.
+
+## Support
+
+This project is free. If it is useful to you, you can [buy me a coffee on Ko-fi](https://ko-fi.com/xsauroxplayer).

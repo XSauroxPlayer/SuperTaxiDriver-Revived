@@ -2,6 +2,8 @@
 
 *[Read in English](README.md)*
 
+[![Support me on Ko-fi](https://ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/xsauroxplayer)
+
 ![In guida a 3440x1440, 21:9](docs/screenshot.png)
 
 **Super Taxi Driver** (1999) su Windows 10 e 11, in italiano, inglese, spagnolo, francese, tedesco o olandese.
@@ -127,3 +129,7 @@ Le finestre di prova stanno in primo piano. Variabili d'ambiente lette da `ddraw
 
 Il codice di questo repository è sotto [licenza MIT](LICENSE); `wrapper\src\third_party\stb_vorbis.c` è di pubblico
 dominio (o MIT), di Sean Barrett. Super Taxi Driver e i suoi dati appartengono ai rispettivi titolari dei diritti.
+
+## Supporto
+
+Questo progetto è gratuito. Se ti è utile, puoi [offrirmi un caffè su Ko-fi](https://ko-fi.com/xsauroxplayer).
